@@ -1,6 +1,6 @@
 # BAB I
 
-## 1.1. Pengantar 
+## 1.1 Pengantar 
  
 ### Pendahuluan 
  
@@ -10,15 +10,15 @@ Javascript adalah bahasa yang berbentuk kumpulan skrip yang fungsinya berjalan p
  
 Javascript bergantung kepada browser (navigator) yang memanggil halaman web yang berisi skrip-skrip Javascript yang tentunya harus terselip di dalam dokumen HTML. Javascript juga tidak memerlukan kompilator atau penterjemah khusus untuk menjalankannya (pada kenyataannya kompilator Javascript sendiri sudah termasuk di dalam browser tersebut). Lain halnya dengan bahasa “Java” (dengan mana JavaScript selalu dibanding-bandingkan) yang memerlukan kompilator khusus untuk menterjemahkannya disisi user/klien.    
 
-## 1.2. Piranti Lunak yang Dibutuhkan
+## 1.2 Piranti Lunak yang Dibutuhkan
 Untuk mempelajari pemrograman JavaScript, ada dua piranti yang diperlukan, yaitu : 
 
-1. Teks Editor
+**1. Teks Editor**
 
    Digunakan untuk menuliskan kode-kode Java Script, teks editor yang dapat digunakan
    antara lain notepad dan ultra edit. 
 
-2. Web Browser
+**2. Web Browser**
    
    Digunakan untuk menampilkan halaman web yang mengandung kode-kode JavaScript.
    Web browser yang digunakan harus mendukung JavaSrcipt. Browser yang dapat digunakan bisa Internet Explorer, 
@@ -28,7 +28,7 @@ Untuk mempelajari pemrograman JavaScript, ada dua piranti yang diperlukan, yaitu
 Kode JavaScript dituliskan pada file HTML.Terdapat dua cara untuk menuliskan kode-kode Java
 Script agar dapat ditampilkan pada halaman HTML, yaitu :
  
-a) JavaScript ditulis pada file yang sama
+**a) JavaScript ditulis pada file yang sama**
 
 Untuk penulisan dengan cara ini, perintah yang digunakan adalah:
 
@@ -52,7 +52,7 @@ Contoh Penulisannya sebagai berikut:
 
 `</HTML>`
 
-b) Javascript ditulis pada file terpisah
+**b) Javascript ditulis pada file terpisah**
 
 Kode JavaScript bisa juga kita buat dalam file terpisah dengan tujuan agar dokumen HTML isinya tidak terlalu panjang. Atribut yang digunakan adalah:
 
@@ -60,7 +60,7 @@ Kode JavaScript bisa juga kita buat dalam file terpisah dengan tujuan agar dokum
 
 Diantara tag `<SCRIPT………> dan <SCRIPT>` tidak diperlukan lagi kode JavaScript-nya karena sudah dibuat dalam file terpisah. File yang mengandung kode Javascript berekstensi **.js**. 
 
-1.4 Program Pertama JavaScript
+### 1.4 Program Pertama JavaScript
 
 Pada bagian ini kita akan membuat program dengan menggunakan Javascript. Program ini akan menampilkan teks “Belajar Pemrograman JavaScript” dengan baris kode sebagai berikut:
  
@@ -75,6 +75,7 @@ Pada bagian ini kita akan membuat program dengan menggunakan Javascript. Program
      </BODY>
 `</HTML>`
  
- 
+Tulislah kode seperti diatas pada program text editor Notepad, lalu simpan dalam file berekstensi **.html**, sebagai contoh **mula.html**, lalu buka kembali file tersebut dengan Mozilla Firefox nanti akan tampil seperti gambar berikut:
+
 
 
