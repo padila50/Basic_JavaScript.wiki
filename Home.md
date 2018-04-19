@@ -10,3 +10,24 @@ Javascript adalah bahasa yang berbentuk kumpulan skrip yang fungsinya berjalan p
  
 Javascript bergantung kepada browser (navigator) yang memanggil halaman web yang berisi skrip-skrip Javascript yang tentunya harus terselip di dalam dokumen HTML. Javascript juga tidak memerlukan kompilator atau penterjemah khusus untuk menjalankannya (pada kenyataannya kompilator Javascript sendiri sudah termasuk di dalam browser tersebut). Lain halnya dengan bahasa “Java” (dengan mana JavaScript selalu dibanding-bandingkan) yang memerlukan kompilator khusus untuk menterjemahkannya di sisi user/klien.    
 
+## 1.2. Piranti Lunak yang Dibutuhkan
+Untuk mempelajari pemrograman JavaScript, ada dua piranti yang diperlukan, yaitu : 
+1. Teks Editor
+   Digunakan untuk menuliskan kode-kode Java Script, teks editor yang dapat digunakan
+   antara lain notepad dan ultra edit. 
+2. Web Browser
+   Digunakan untuk menampilkan halaman web yang mengandung kode-kode JavaScript.
+   Web browser yang digunakan harus mendukung Java Srcipt. Browser yang dapat digunakan adalah internet explorer dan 
+   Netscape Navigator.
+ 
+## 1.3 Penulisan JavaScript
+Kode JavaScript dituliskan pada file HTML.Terdapat dua cara untuk menuliskan kode-kode Java
+Script agar dapat ditampilkan pada halaman HTML, yaitu :
+ 
+a) JavaScript ditulis pada file yang sama
+Untuk penulisan dengan cara ini, perintah yang digunakan adalah 
+`<SCRIPT LANGUANGE =”JavaScript” >program java script disini</SCRIPT>`. 
+
+Perintah tersebut biasanya diletakkan diantara Tag `<BODY>…</BODY>`
+Contoh Penulisan : 
+
