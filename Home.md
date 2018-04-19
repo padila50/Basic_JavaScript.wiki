@@ -9,7 +9,7 @@ dinamakan _“LiveScript”_ yang berfungsi sebagai bahasa sederhana untuk brows
 Navigator 2. Pada awalnya bahasa ini banyak dikritik karena kurang aman, pengembangannya
 yang terkesan buru-buru dan tidak ada pesan kesalahan yang ditampilkan jika setiap kali ada
 kesalahan pada saat penyusunan suatu program. Kemudian sejalan dengan giatnya kerjasama
-antara Netscape dan Sun (Pengembang bahasa pemrograman “Java” ) kala itu, maka
+antara Netscape dan Sun (Pengembang bahasa pemrograman “Java”) kala itu, maka
 Netscape memberikan nama _“JavaScript”_ kepada bahasa tersebut pada tanggal 4 desember 1995.
 Pada saat yang bersamaan Microsoft sendiri mencoba untuk mengadaptasi teknologi ini yang
 oleh pihak mereka disebut sebagai “Jscript” di browser Internet Explorer 3.  
