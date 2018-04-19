@@ -1,6 +1,6 @@
 # BAB I
 
-## 1.1 Pengantar 
+## 1.1. Pengantar 
  
 ### Pendahuluan 
  
