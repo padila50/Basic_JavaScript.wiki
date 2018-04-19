@@ -30,9 +30,51 @@ Script agar dapat ditampilkan pada halaman HTML, yaitu :
  
 a) JavaScript ditulis pada file yang sama
 
-Untuk penulisan dengan cara ini, perintah yang digunakan adalah 
-`<SCRIPT LANGUANGE =”JavaScript”>Kode program JavaScript disini</SCRIPT>`.
+Untuk penulisan dengan cara ini, perintah yang digunakan adalah:
 
-Perintah tersebut biasanya diletakkan diantara Tag `<BODY>…</BODY>`
-Contoh Penulisan : 
+                     <SCRIPT LANGUANGE =”JavaScript”>Kode program JavaScript disini</SCRIPT>
+
+Perintah tersebut biasanya diletakkan diantara Tag `<BODY>......</BODY>`.
+
+Contoh Penulisannya sebagai berikut:
+
+`<HTML>`
+
+      <HEAD>
+           <TITLE>………</TITLE>
+      </HEAD>
+     <BODY>
+         <SCRIPT LANGUAGE=”Javascript”>
+             kode javascript disini
+         </SCRIPT>
+         kode HTML disini
+     </BODY>
+
+`</HTML>`
+
+b) Javascript ditulis pada file terpisah
+
+Kode JavaScript bisa juga kita buat dalam file terpisah dengan tujuan agar dokumen HTML isinya tidak terlalu panjang. Atribut yang digunakan adalah:
+
+                                      <SCRIPT SRC=”namafile.js”>…</SCRIPT>
+
+Diantara tag `<SCRIPT………> dan <SCRIPT>` tidak diperlukan lagi kode JavaScript-nya karena sudah dibuat dalam file terpisah. File yang mengandung kode Javascript berekstensi **.js**. 
+
+1.4 Program Pertama JavaScript
+
+Pada bagian ini kita akan membuat program dengan menggunakan Javascript. Program ini akan menampilkan teks “Belajar Pemrograman JavaScript” dengan baris kode sebagai berikut:
+ 
+`<HTML>`
+
+     <BODY>
+          <SCRIPT language="JavaScript">
+             <!--
+                document.write("Belajar Pemrograman Javascript!");
+             //-->
+          </SCRIPT>
+     </BODY>
+`</HTML>`
+ 
+ 
+
 
