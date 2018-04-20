@@ -32,7 +32,7 @@ Script agar dapat ditampilkan pada halaman HTML, yaitu :
 
 Untuk penulisan dengan cara ini, perintah yang digunakan adalah:
 
-                     <SCRIPT LANGUANGE =”JavaScript”>Kode program JavaScript disini</SCRIPT>
+                 <SCRIPT LANGUANGE =”JavaScript”>Kode program JavaScript disini</SCRIPT>
 
 Perintah tersebut biasanya diletakkan diantara Tag `<BODY>......</BODY>`.
 
@@ -56,7 +56,7 @@ Contoh Penulisannya sebagai berikut:
 
 Kode JavaScript bisa juga kita buat dalam file terpisah dengan tujuan agar dokumen HTML isinya tidak terlalu panjang. Atribut yang digunakan adalah:
 
-                                      <SCRIPT SRC=”namafile.js”>…</SCRIPT>
+                                <SCRIPT SRC=”namafile.js”>…</SCRIPT>
 
 Diantara tag `<SCRIPT………> dan <SCRIPT>` tidak diperlukan lagi kode JavaScript-nya karena sudah dibuat dalam file terpisah. File yang mengandung kode Javascript berekstensi **.js**. 
 
