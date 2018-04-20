@@ -69,13 +69,19 @@ Pada bagian ini kita akan membuat program dengan menggunakan Javascript. Program
      <BODY>
           <SCRIPT language="JavaScript">
              <!--
-                document.write("Belajar Pemrograman Javascript!");
+                document.write("Belajar Pemrograman JavaScript!");
              //-->
           </SCRIPT>
      </BODY>
 `</HTML>`
  
 Tulislah kode seperti diatas pada program text editor Notepad, lalu simpan dalam file berekstensi **.html**, sebagai contoh **mula.html**, lalu buka kembali file tersebut dengan Mozilla Firefox nanti akan tampil seperti gambar berikut:
+
+![Mula](https://drive.google.com/drive/u/1/folders/1zU9h0z0cCSMPSXSovJfd6YndQXwFIsUB)
+
+
+
+
 
 
 
