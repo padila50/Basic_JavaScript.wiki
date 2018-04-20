@@ -1,4 +1,4 @@
-# BAB I
+# BAB I PERKENALAN AWAL
 
 ## 1.1 Pengantar 
  
@@ -78,6 +78,51 @@ Pada bagian ini kita akan membuat program dengan menggunakan Javascript. Program
 Tulislah kode seperti diatas pada program text editor Notepad, lalu simpan dalam file berekstensi **.html**, sebagai contoh **mula.html**, lalu buka kembali file tersebut dengan Mozilla Firefox nanti akan tampil seperti gambar berikut:
 
 https://drive.google.com/drive/u/1/folders/1zU9h0z0cCSMPSXSovJfd6YndQXwFIsUB
+
+# BAB 2 VARIABEL JAVASCRIPT
+ 
+## 2.1 Variabel dalam JavaScript
+
+Variabel adalah empat dimana kita menyimpan nilai-nilai atau informasi-informasi pada JavaScript.
+Variabel yang dideklarasikan dapat di isi dengan nilai apa saja. Dalam JavaScript pendeklarasian sebuah variabel sifatnya opsional, artinya kita boleh mendeklarasikan atau tidak hal tersebut tidak menjadi masalah. Jika anda memberi nilai pada
+variabel, maka dalam JavaScript dianggap bahwa anda telah mendeklarasikan variabel tersebut.
+Aturan penamaan variabel : 
+
+1. Harus diawali dengan karakter (huruf atau baris bawah);
+2. Tidak boleh menggunakan spasi;
+3. Huruf Kapital dan kecil memiliki arti yang berbeda;
+4. Tidak boleh menggunakan kata-kata yang merupakan perintah dalam JavaScript. 
+
+Deklarasi Variabel
+Var nama_variabel = nilai 
+
+Contoh : 
+
+`var nama;`
+
+`var nama = ” Zaskia Mecca”`
+
+`var X = 1998;`
+
+`var Y;`
+
+`Nama = ”Bunga Lestari”`
+
+`X = 1990;`
+
+`Y = 08170223513` 
+
+## 2.2 Tipe Data 
+
+Tidak seperti bahasa pemrograman lainnya, JavaScript tidak memiliki tipe data secara explisit. Hal ini dapat dilihat dari beberapa contoh variabel diatas. Anda mendeklarasikan variabel tapi tidak menentukan tipenya. Meskipun JavaScript tidak memiliki tipe data secara explisit. JavaScript mempunyai tipe data implisit. Terdapat empat macam tipe data implisit yang dimiliki oleh JavaScript yaitu : 
+
+1. Numerik, seperti : 0222532531, 1000, 45, 3.146789 dsb;
+
+2. String, seperti : “Hallo”, “April”, “Jl. Setiabudi No 17A”, “Cece Kirani” dsb;
+
+3. Boolean, bernilai true atau false;
+
+4. Null, variabel yang tidak diinisilisasi.
 
 
 
