@@ -64,8 +64,6 @@ Diantara tag `<SCRIPT………> dan <SCRIPT>` tidak diperlukan lagi kode JavaScr
 
 Pada bagian ini kita akan membuat program dengan menggunakan Javascript. Program ini akan menampilkan teks “Belajar Pemrograman JavaScript” dengan baris kode sebagai berikut:
 
-![Image](https://drive.google.com/drive/u/1/folders/1zU9h0z0cCSMPSXSovJfd6YndQXwFIsUB)
- 
 `<HTML>`
 
      <BODY>
