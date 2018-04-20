@@ -1,4 +1,4 @@
-# BAB I PERKENALAN AWAL
+# BAB I Perkenalan Awal
 
 ## 1.1 Pengantar 
  
@@ -63,6 +63,8 @@ Diantara tag `<SCRIPT………> dan <SCRIPT>` tidak diperlukan lagi kode JavaScr
 ### 1.4 Program Pertama JavaScript
 
 Pada bagian ini kita akan membuat program dengan menggunakan Javascript. Program ini akan menampilkan teks “Belajar Pemrograman JavaScript” dengan baris kode sebagai berikut:
+
+![Image](https://drive.google.com/drive/u/1/folders/1zU9h0z0cCSMPSXSovJfd6YndQXwFIsUB)
  
 `<HTML>`
 
@@ -79,7 +81,7 @@ Tulislah kode seperti diatas pada program text editor Notepad, lalu simpan dalam
 
 https://drive.google.com/drive/u/1/folders/1zU9h0z0cCSMPSXSovJfd6YndQXwFIsUB
 
-# BAB 2 VARIABEL JAVASCRIPT
+# BAB 2 Variabel JavaScript
  
 ## 2.1 Variabel dalam JavaScript
 
